@@ -9,16 +9,23 @@ dataset = 01 /home/geiszler/Documents/PTMShepherdTestCases/01/psm.tsv /home/geis
 dataset = 02 /home/geiszler/Documents/PTMShepherdTestCases/02/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/02
 
 threads = 8
+
 histo_bindivs = 5000
+
 histo_smoothbins = 2
 
 peakpicking_promRatio = 0.3
+
 peakpicking_width = 0.002
+
 peakpicking_topN = 500
+
 precursor_tol = 0.01
 
 spectra_ppmtol = 20.0
+
 spectra_condPeaks = 100
+
 spectra_condRatio = 0.02
 
 varmod_masses = Failed_Carbamidomethylation:-57.021464 //name:shift,name2:shift2
