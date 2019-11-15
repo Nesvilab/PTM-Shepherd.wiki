@@ -4,7 +4,7 @@ java -jar ptm-shepherd.jar path/to/config.txt
 
 ### Template configuration file with default values:
 
-`dataset = 01 /home/geiszler/Documents/PTMShepherdTestCases/01/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/01
+dataset = 01 /home/geiszler/Documents/PTMShepherdTestCases/01/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/01
 dataset = 02 /home/geiszler/Documents/PTMShepherdTestCases/02/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/02
 
 threads = 8
@@ -24,7 +24,7 @@ varmod_masses = Failed_Carbamidomethylation:-57.021464 //name:shift,name2:shift2
 
 localization_background = 4
 
-output_extended = false`
+output_extended = false
 
 
 ### Required parameters:
