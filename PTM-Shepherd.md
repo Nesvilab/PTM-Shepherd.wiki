@@ -3,30 +3,30 @@ java -jar ptm-shepherd.jar path/to/config.txt
 
 
 ### Template configuration file with default values:
-“””
-dataset = 01 /home/geiszler/Documents/PTMShepherdTestCases/01/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/01
-dataset = 02 /home/geiszler/Documents/PTMShepherdTestCases/02/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/02
 
-threads = 8
-histo_bindivs = 5000
-histo_smoothbins = 2
+`dataset = 01 /home/geiszler/Documents/PTMShepherdTestCases/01/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/01`
+`dataset = 02 /home/geiszler/Documents/PTMShepherdTestCases/02/psm.tsv /home/geiszler/Documents/PTMShepherdTestCases/02`
 
-peakpicking_promRatio = 0.3
-peakpicking_width = 0.002
-peakpicking_topN = 500
+`threads = 8`
+`histo_bindivs = 5000`
+`histo_smoothbins = 2`
 
-precursor_tol = 0.01
+`peakpicking_promRatio = 0.3`
+`peakpicking_width = 0.002`
+`peakpicking_topN = 500`
 
-spectra_ppmtol = 20.0
-spectra_condPeaks = 100
-spectra_condRatio = 0.02
+`precursor_tol = 0.01`
 
-varmod_masses = Failed_Carbamidomethylation:-57.021464 //name:shift,name2:shift2
+`spectra_ppmtol = 20.0`
+`spectra_condPeaks = 100`
+`spectra_condRatio = 0.02`
 
-localization_background = 4
+`varmod_masses = Failed_Carbamidomethylation:-57.021464 //name:shift,name2:shift2`
 
-output_extended = false
-“””
+`localization_background = 4`
+
+`output_extended = false`
+
 
 ### Required parameters:
 Datasets are passed to PTM-Shepherd in the form of Philosopher psm.tsv files. If experiments (parameter: dataset) are given different names, they will be analyzed as separate experiments. If experiments share the same name, they will be pooled together during analysis. To pass datasets to PTM-Shepherd, format lines like this (one per psm.tsv file):
