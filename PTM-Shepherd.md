@@ -32,6 +32,7 @@ Datasets are passed to PTM-Shepherd in the form of Philosopher psm.tsv files. If
 
 
 dataset = $DATASETNAME01[space]path/to/psm01.tsv[space]path/to/mzML/directory
+
 dataset = $DATASETNAME02[space]path/to/psm02.tsv[space]path/to/mzML/directory
 
 This is the only required parameter. 
