@@ -63,3 +63,21 @@ localization_background → takes integer values 1-4. Background of peptides aga
 * * 3 = unique peptides with localizable mass shifts within the entire dataset are used as background
 * * 4 = PSMs with localizable mass shifts within the entire dataset are used as background
 * Output_extended = takes true/false. Prints additional files related to the analysis. Useful if you are interested in spectrum-level analysis rather than aggregate analysis.
+
+### Output
+Global.combined.tsv. This table is a summary table produced from the most important features of the extended output. Its features are:
+* Peak Apex → apex of the detected peak (Da)
+* Peak Lower → lower bound of the detected peak (Da), determined by precursor tolerance or the detection of an adjacent peak
+* Peak Upper → upper bound of the detected peak (Da), determined by precursor tolerance or the detection of an adjacent peak
+* PSMs → the number of PSMs contained within the peak boundary. This is reported for each dataset if multiple datasets are used as input
+* PSMs/million → the number of PSMs over the number of scans collected in the experiment. This is reported for each dataset if multiple datasets are used as input.
+* Peptides → the number of unique peptides containing the mass shift
+* % in unmodified → the percentage of PSMs in this mass bin with a corresponding PSM in the unmodified bin
+* Potential Modification 1 / 2 → modification annotations derived from Unimod. Isobaric modifications are denoted with a “/” between them. The combination of the two modifications adds up to the total mass shift
+* Similarity (mean) → modified peptides are compared to their unmodified counterparts. When multiple modified-unmodified comparisons are done for a single peptide, the cosine similarity similarity scores are averaged for the peptide. The peptide scores are then averaged across all peptides in the mass shift bin. These comparisons are only done for peptides in the same charge state.
+* Similarity (variance) → variance in peptide similarity scores discusses above
+* DeltaRT (mean) → modified peptides are compared to their unmodified counterparts. When multiple modified-unmodified comparisons are done for a single peptide, the changes in retention times are averaged for the peptide. The peptide scores are then averaged across all peptides in the mass shift bin. These are only done for peptides in the same run.
+* DeltaRT (variance) → variance in peptide changes in retention time scores discussed above
+* Localized PSMs → number of PSMs in the mass bin that showed at least one additional matched ion when the mass shift is placed on a residue
+* N-term rate → percentage of PSMs with an uninterrupted string of localized residues from the N-terminus. This is calculated differently from other enrichment scores due to the difference in assumptions underlying N-terminal and residue-specific localization.
+* Residue enrichment scores → The first number reported is the enrichment score, roughly equivalent to the odds of being localized to this residue vs other residues. The background for this calculation is discussed above. The second number reported is the weighted number of PSMs where the mass shift was localized to this residue. Shifts localizing to multiple residues are divided by the number of localized residues in the spectra.
