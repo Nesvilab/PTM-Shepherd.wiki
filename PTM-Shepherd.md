@@ -65,7 +65,7 @@ localization_background → takes integer values 1-4. Background of peptides aga
 * Output_extended = takes true/false. Prints additional files related to the analysis. Useful if you are interested in spectrum-level analysis rather than aggregate analysis.
 
 ### Output
-Global.combined.tsv. This table is a summary table produced from the most important features of the extended output. Its features are:
+Global.profile.tsv. This table is a summary table produced from the most important features of the extended output. Its features are:
 * Peak Apex → apex of the detected peak (Da)
 * Peak Lower → lower bound of the detected peak (Da), determined by precursor tolerance or the detection of an adjacent peak
 * Peak Upper → upper bound of the detected peak (Da), determined by precursor tolerance or the detection of an adjacent peak
