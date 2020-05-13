@@ -81,3 +81,9 @@ Global.profile.tsv. This table is a summary table produced from the most importa
 * Localized PSMs → number of PSMs in the mass bin that showed at least one additional matched ion when the mass shift is placed on a residue
 * N-term rate → percentage of PSMs with an uninterrupted string of localized residues from the N-terminus. This is calculated differently from other enrichment scores due to the difference in assumptions underlying N-terminal and residue-specific localization.
 * Residue enrichment scores → The first number reported is the enrichment score, roughly equivalent to the odds of being localized to this residue vs other residues. The background for this calculation is discussed above. The second number reported is the weighted number of PSMs where the mass shift was localized to this residue. Shifts localizing to multiple residues are divided by the number of localized residues in the spectra.
+
+Global.modsummary.tsv. This table is a summary table produced from the most important features of the extended output. Its features are:
+* Modification → The name of the modifications as found in the global.profile.tsv
+* Theoretical mass shift → The theoretical mass of the modification from Unimod.org if annotated, or the peak apex of unannotated modifications.
+* PSMs → The number of PSMs with the identified modification. This includes any row from the global.profile.tsv where the modification appears. For example, a 'Methylation' entry in the global.modsummary.tsv will include PSMs corresponding to 'Methylation' and 'Methylation + First isotopic peak' from the global.profile.tsv.
+* PSMs/million → The number of PSMs from the previous column scaled by the number of scans collected in the experiment.
